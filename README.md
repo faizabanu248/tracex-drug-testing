@@ -49,7 +49,4 @@ python app.py                # then open the link shown in the terminal
 
 <!-- Add screenshots of New test, a result and the History page -->
 
-## Team
 
-Faiza Banu · Bhoomika S
-Guide: Dr. H. Umadevi
